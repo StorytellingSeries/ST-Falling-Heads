@@ -1,0 +1,25 @@
+name: '${name}'
+prefix: '${prefix}'
+description: '${description}'
+version: '${version}'
+
+main: com.storyteam.stfallingheads.STFallingHeads
+api-version: '${apiVersion}'
+folia-supported: true
+load: POSTWORLD
+
+authors: [ ${authors} ]
+website: https://github.com/cbejl
+
+softdepend: ["PlaceholderAPI"]
+
+libraries:
+  ${libraries}
+
+permissions:
+  fallingheads.reload:
+    description: Permission to use `/fallingheads reload` command
+    default: op
+  fallingheads.invincible:
+    description: This permission doesn’t allow the player to drop their head
+    default: false

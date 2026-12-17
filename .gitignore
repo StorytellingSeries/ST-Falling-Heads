@@ -1,0 +1,14 @@
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+CHANGELOG.md
+
+# other
+run
