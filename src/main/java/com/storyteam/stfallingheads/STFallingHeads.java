@@ -5,6 +5,7 @@ import lombok.Getter;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.minimessage.MiniMessage;
 import net.kyori.adventure.text.minimessage.tag.resolver.Placeholder;
+import org.bstats.bukkit.Metrics;
 import org.bukkit.Bukkit;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.entity.Entity;
@@ -29,6 +30,7 @@ public final class STFallingHeads extends JavaPlugin {
         instance = this;
         saveDefaultConfig();
         reloadConfig();
+        new Metrics(this, 36118);
 
         this.getServer().getPluginManager().registerEvents(new PlayerDeathEventListener(), this);
         getLifecycleManager()
