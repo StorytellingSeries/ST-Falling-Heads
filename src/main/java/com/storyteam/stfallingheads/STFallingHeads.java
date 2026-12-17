@@ -3,6 +3,8 @@ package com.storyteam.stfallingheads;
 import io.papermc.paper.plugin.lifecycle.event.types.LifecycleEvents;
 import lombok.Getter;
 import net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.minimessage.MiniMessage;
+import net.kyori.adventure.text.minimessage.tag.resolver.Placeholder;
 import org.bukkit.Bukkit;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.entity.Entity;
@@ -81,13 +83,14 @@ public final class STFallingHeads extends JavaPlugin {
     }
 
     private static Component parsePlaceholders(String text, Player player, Entity killer) {
-        String result = text
-                .replace("<player_name>", player.getName())
-                .replace("<killer_name>", killer.getName());
-
+        String result = text;
         if (placeholderApiEnabled) result = PlaceholderParser.parse(player, result);
 
-        return Component.text(result);
+        return MiniMessage.miniMessage().deserialize(
+                result,
+                Placeholder.unparsed("player_name", player.getName()),
+                Placeholder.unparsed("killer_name", killer.getName())
+        );
     }
 
     private static List<Component> parseItemLore(Player player, Entity killer) {

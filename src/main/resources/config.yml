@@ -1,5 +1,6 @@
 #Entities that can trigger a player head drop. Format: `ENTITY:PERCENTAGE`
 #`SELF` - player died by his own hand.
+#Search entity types: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html#enum-constant-summary
 drop_initiators:
   - 'CREEPER:100'
   - 'SELF:50'
@@ -11,10 +12,12 @@ required_charged_creeper: true
 #If true - head will have a custom name.
 custom_skull_name: false
 #Custom head name. (<player_name> is player name, <killer_name> is killer name. You also can use PlaceholderAPI placeholders if PlaceholderAPI installed)
-skull_name: "<player_name> head."
+#MiniMessage format
+skull_name: "<color:#FFFFFF><player_name> head."
 
 #If true - head will have a custom lore.
 custom_skull_lore: false
 #Custom head lore. (<player_name> is player name, <killer_name> is killer name. You also can use PlaceholderAPI placeholders if PlaceholderAPI installed)
+#MiniMessage format
 skull_lore:
-  - "Killer: <killer_name>"
+  - "<color:#2E030F>Killer: <killer_name>"
