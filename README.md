@@ -8,7 +8,7 @@ Simple flexible Minecraft **paper** plugin for players heads drops.
 Tested on versions from 1.20.6 to 26.3. *(including Folia)*
 
 ---
-## Plugin support:
+## Features:
 
 - Choose which entities can cause a player’s head to drop on death and set a separate drop chance for each. (`SELF` type  supported!)
 - Optional charged creeper requirement. For vanilla-like behavior, require creepers to be charged before they can cause a player head to fall-off.
@@ -16,10 +16,10 @@ Tested on versions from 1.20.6 to 26.3. *(including Folia)*
 - `fallingheads.invincible` permission! With this permission, you won’t lose your head!
 
 ---
-## Plugin DIDNT support:
+## Limitations:
 
-- Mobs heads drop.
-- Head drop without killer.
+- Head drops are limited to players. (No mobs heads drop)
+- Killer is required for a head to drop.
 
 You can offer your ideas and suggestions - [HERE](https://github.com/StorytellingSeries/ST-Falling-Heads/issues).
 
